@@ -1,0 +1,89 @@
+{
+  "schema_name": "notion_marketplace_writeup_schema",
+  "version": "1.0",
+  "description": "Structured output format for Notion Marketplace product listings and support FAQs.",
+  "fields": {
+    "product_name": "Marketplace-ready product name.",
+    "short_tagline": "One sentence explaining the product outcome.",
+    "product_summary": "Short description of what the buyer gets and why it matters.",
+    "ideal_buyer": [
+      "Buyer persona 1",
+      "Buyer persona 2"
+    ],
+    "pain_points_solved": [
+      "Pain point 1",
+      "Pain point 2"
+    ],
+    "what_is_included": [
+      {
+        "component": "Template, database, dashboard, guide, agent spec, checklist, etc.",
+        "description": "What this component does."
+      }
+    ],
+    "key_features": [
+      {
+        "feature": "Feature name",
+        "buyer_value": "Why it matters to the buyer."
+      }
+    ],
+    "use_cases": [
+      "Use case 1",
+      "Use case 2"
+    ],
+    "setup_instructions": [
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ],
+    "recommended_screenshots": [
+      "Screenshot 1",
+      "Screenshot 2"
+    ],
+    "buyer_outcomes": [
+      "Outcome 1",
+      "Outcome 2"
+    ],
+    "differentiators": [
+      "Differentiator 1",
+      "Differentiator 2"
+    ],
+    "limitations": [
+      "Limitation 1",
+      "Limitation 2"
+    ],
+    "support_faqs": [
+      {
+        "question": "Buyer question",
+        "answer": "Clear support answer."
+      }
+    ],
+    "troubleshooting": [
+      {
+        "issue": "Common issue",
+        "likely_cause": "Why it happens",
+        "fix": "How to resolve it"
+      }
+    ],
+    "update_notes": [
+      {
+        "version": "Version number",
+        "change_summary": "What changed",
+        "buyer_action_required": "None, optional, or required steps"
+      }
+    ],
+    "support_boundaries": [
+      "What support includes",
+      "What support does not include"
+    ],
+    "seo_keywords": [
+      "keyword 1",
+      "keyword 2"
+    ],
+    "pricing_hypothesis": {
+      "free_version": "What to include in a free version",
+      "paid_version": "What to include in a paid version",
+      "recommended_price_range": "Suggested price range",
+      "rationale": "Why this pricing makes sense"
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "product_name": "Workspace decay detector",
+  "short_tagline": "Find stale, ownerless, and low-trust Notion content before it breaks team workflows.",
+  "product_summary": "Workspace decay detector is a Notion audit system for teams whose pages, databases, and documentation have started to sprawl. It helps you identify stale content, missing ownership, duplicated knowledge, and unclear review status so you can clean the workspace without starting from scratch.",
+  "ideal_buyer": [
+    "Content operations leads",
+    "Knowledge managers",
+    "Startup operators",
+    "Enablement teams",
+    "AI adoption leads preparing internal knowledge for AI retrieval"
+  ],
+  "pain_points_solved": [
+    "Nobody knows which Notion pages are still trustworthy.",
+    "Important documentation has no clear owner.",
+    "Old pages keep showing up in search.",
+    "Teams duplicate work because the source of truth is unclear.",
+    "AI tools may retrieve outdated or unreviewed internal content."
+  ],
+  "what_is_included": [
+    {
+      "component": "Workspace audit database",
+      "description": "Tracks pages, owners, review dates, status, decay score, risk tier, and recommended cleanup actions."
+    },
+    {
+      "component": "Decay scoring rubric",
+      "description": "Helps prioritize which pages need review, ownership, merging, or archival."
+    },
+    {
+      "component": "Cleanup dashboard",
+      "description": "Shows critical, accumulating, and managed workspace risks."
+    },
+    {
+      "component": "Review checklist",
+      "description": "Gives teams a repeatable process for deciding whether to keep, update, merge, or archive content."
+    },
+    {
+      "component": "Support FAQ",
+      "description": "Explains setup, customization, common issues, and limitations."
+    }
+  ],
+  "key_features": [
+    {
+      "feature": "Decay score",
+      "buyer_value": "Turns vague workspace mess into a visible prioritization system."
+    },
+    {
+      "feature": "Owner tracking",
+      "buyer_value": "Prevents important content from becoming nobody\u2019s responsibility."
+    },
+    {
+      "feature": "Cleanup recommendation field",
+      "buyer_value": "Moves the team from audit paralysis to action."
+    },
+    {
+      "feature": "Risk-tiered dashboard",
+      "buyer_value": "Makes cleanup work easier to prioritize."
+    }
+  ],
+  "use_cases": [
+    "Quarterly Notion workspace cleanup",
+    "Preparing internal documentation for AI search or RAG workflows",
+    "Reducing duplicate knowledge across teams",
+    "Creating a governance system for content-heavy workspaces",
+    "Cleaning up inherited or messy Notion environments"
+  ],
+  "setup_instructions": [
+    "Duplicate the template into your Notion workspace.",
+    "Open the Workspace audit database.",
+    "Add the pages, databases, or documentation areas you want to review.",
+    "Assign an owner where known.",
+    "Add last reviewed dates if available.",
+    "Use the decay scoring rubric to classify each item.",
+    "Review the cleanup dashboard and start with critical items."
+  ],
+  "recommended_screenshots": [
+    "Main workspace audit dashboard",
+    "Critical risk view",
+    "Decay scoring rubric",
+    "Cleanup recommendation view",
+    "Review checklist page"
+  ],
+  "buyer_outcomes": [
+    "A clearer view of which Notion content can still be trusted.",
+    "A prioritized cleanup queue.",
+    "More accountable workspace ownership.",
+    "A stronger foundation for AI-assisted knowledge workflows."
+  ],
+  "differentiators": [
+    "Designed around workspace governance, not aesthetic dashboards.",
+    "Built for content reliability and AI readiness.",
+    "Uses a practical decay model instead of vague organization advice.",
+    "Helps teams decide what to update, merge, archive, or assign."
+  ],
+  "limitations": [
+    "This template does not automatically crawl your entire Notion workspace.",
+    "It does not delete, archive, or update pages automatically.",
+    "It requires manual review unless connected to external automation.",
+    "It cannot determine factual accuracy without human validation."
+  ],
+  "support_faqs": [
+    {
+      "question": "Does this template automatically scan my Notion workspace?",
+      "answer": "No. The base version is a manual audit system. You add the pages, databases, or documentation areas you want to review. Automation can be added separately with Notion API, Make, Zapier, n8n, or custom scripts."
+    },
+    {
+      "question": "Can I customize the decay score?",
+      "answer": "Yes. The scoring model is meant to be adjusted. You can change the weighting for age, ownership, review status, duplication risk, and business importance."
+    },
+    {
+      "question": "Is this only for content teams?",
+      "answer": "No. It works for content teams, ops teams, enablement teams, founders, agencies, and anyone managing a messy Notion workspace."
+    },
+    {
+      "question": "Will this fix outdated documentation automatically?",
+      "answer": "No. It identifies and prioritizes cleanup work. A human still needs to review the content and decide whether to update, merge, archive, or keep it."
+    },
+    {
+      "question": "Can I use this before implementing AI search or a RAG system?",
+      "answer": "Yes. That is one of the strongest use cases. It helps identify low-trust content before AI systems retrieve and reuse it."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "issue": "The dashboard looks empty.",
+      "likely_cause": "No pages or audit items have been added to the Workspace audit database.",
+      "fix": "Add at least one page or documentation area and fill in the status, owner, and review fields."
+    },
+    {
+      "issue": "Too many pages are marked critical.",
+      "likely_cause": "The scoring model may be too strict for your workspace.",
+      "fix": "Adjust score thresholds or add a business importance field to separate old but harmless pages from high-risk pages."
+    },
+    {
+      "issue": "The team does not know who owns pages.",
+      "likely_cause": "The workspace has ownership debt.",
+      "fix": "Create a temporary 'Needs owner' status and assign ownership during cleanup reviews."
+    }
+  ],
+  "update_notes": [
+    {
+      "version": "1.0",
+      "change_summary": "Initial release with audit database, scoring rubric, cleanup dashboard, and FAQ.",
+      "buyer_action_required": "Duplicate the template and customize scoring thresholds."
+    }
+  ],
+  "support_boundaries": [
+    "Support includes help understanding the template structure and setup flow.",
+    "Support does not include custom workspace cleanup, API automation, or done-for-you Notion consulting unless purchased separately."
+  ],
+  "seo_keywords": [
+    "Notion workspace audit",
+    "Notion knowledge management",
+    "Notion documentation template",
+    "Notion content governance",
+    "Notion AI readiness",
+    "workspace cleanup template"
+  ],
+  "pricing_hypothesis": {
+    "free_version": "Simple audit database, cleanup checklist, and basic scoring rubric.",
+    "paid_version": "Advanced scoring model, dashboards, support FAQ, AI readiness checklist, and implementation guide.",
+    "recommended_price_range": "$19 to $49",
+    "rationale": "The product solves an operational pain for teams and creators, but setup remains mostly manual in the base version."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_name": "notion_agent_spec_output_schema",
+  "version": "2.0",
+  "description": "Structured output format for Notion agent specifications, now including marketplace packaging and support documentation hooks.",
+  "fields": {
+    "agent_name": "Short, memorable name for the Notion agent.",
+    "one_line_positioning": "Plain-English explanation of what the agent does.",
+    "target_user": "Primary user or buyer.",
+    "problem_statement": "The workflow pain the agent solves.",
+    "jobs_to_be_done": [
+      "Job 1",
+      "Job 2",
+      "Job 3"
+    ],
+    "primary_trigger": "The event or user action that starts the agent workflow.",
+    "inputs": [
+      {
+        "input_name": "Name of input",
+        "input_type": "Text, database property, uploaded file, page content, URL, status change, date, etc.",
+        "required": true,
+        "notes": "How the input is used."
+      }
+    ],
+    "outputs": [
+      {
+        "output_name": "Name of output",
+        "output_format": "Page, database update, checklist, summary, recommendation, dashboard, etc.",
+        "destination": "Where the output should live in Notion."
+      }
+    ],
+    "notion_databases": [
+      {
+        "database_name": "Database name",
+        "purpose": "What this database manages",
+        "recommended_properties": [
+          {
+            "property_name": "Property name",
+            "property_type": "Select, multi-select, status, relation, rollup, date, people, checkbox, formula, text, URL",
+            "purpose": "Why this property exists"
+          }
+        ]
+      }
+    ],
+    "workflow_logic": [
+      {
+        "step": 1,
+        "action": "What happens",
+        "decision_rule": "Condition or logic",
+        "owner": "User, agent, reviewer, admin"
+      }
+    ],
+    "marketplace_packaging": "Reference the notion_marketplace_writeup_schema when the user wants marketplace copy, product packaging, FAQs, support docs, or sales-page content.",
+    "implementation_checklist": [
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ]
+  }
+}
